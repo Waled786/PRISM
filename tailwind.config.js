@@ -1,0 +1,122 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        // Semantic tokens driven by CSS variables (dark-mode ready)
+        bg: 'rgb(var(--bg) / <alpha-value>)',
+        surface: 'rgb(var(--surface) / <alpha-value>)',
+        card: 'rgb(var(--card) / <alpha-value>)',
+        border: 'rgb(var(--border) / <alpha-value>)',
+        divider: 'rgb(var(--divider) / <alpha-value>)',
+        hover: 'rgb(var(--hover) / <alpha-value>)',
+        active: 'rgb(var(--active) / <alpha-value>)',
+        disabled: 'rgb(var(--disabled) / <alpha-value>)',
+        'text-primary': 'rgb(var(--text-primary) / <alpha-value>)',
+        'text-secondary': 'rgb(var(--text-secondary) / <alpha-value>)',
+        'text-muted': 'rgb(var(--text-muted) / <alpha-value>)',
+        primary: {
+          DEFAULT: 'rgb(var(--primary) / <alpha-value>)',
+          fg: 'rgb(var(--primary-fg) / <alpha-value>)',
+          soft: 'rgb(var(--primary-soft) / <alpha-value>)',
+          50: 'rgb(var(--primary-50) / <alpha-value>)',
+          100: 'rgb(var(--primary-100) / <alpha-value>)',
+          200: 'rgb(var(--primary-200) / <alpha-value>)',
+          300: 'rgb(var(--primary-300) / <alpha-value>)',
+          400: 'rgb(var(--primary-400) / <alpha-value>)',
+          500: 'rgb(var(--primary-500) / <alpha-value>)',
+          600: 'rgb(var(--primary-600) / <alpha-value>)',
+          700: 'rgb(var(--primary-700) / <alpha-value>)',
+          800: 'rgb(var(--primary-800) / <alpha-value>)',
+          900: 'rgb(var(--primary-900) / <alpha-value>)',
+        },
+        secondary: {
+          DEFAULT: 'rgb(var(--secondary) / <alpha-value>)',
+          fg: 'rgb(var(--secondary-fg) / <alpha-value>)',
+          soft: 'rgb(var(--secondary-soft) / <alpha-value>)',
+        },
+        accent: {
+          DEFAULT: 'rgb(var(--accent) / <alpha-value>)',
+          fg: 'rgb(var(--accent-fg) / <alpha-value>)',
+          soft: 'rgb(var(--accent-soft) / <alpha-value>)',
+        },
+        success: {
+          DEFAULT: 'rgb(var(--success) / <alpha-value>)',
+          soft: 'rgb(var(--success-soft) / <alpha-value>)',
+          fg: 'rgb(var(--success-fg) / <alpha-value>)',
+        },
+        warning: {
+          DEFAULT: 'rgb(var(--warning) / <alpha-value>)',
+          soft: 'rgb(var(--warning-soft) / <alpha-value>)',
+          fg: 'rgb(var(--warning-fg) / <alpha-value>)',
+        },
+        error: {
+          DEFAULT: 'rgb(var(--error) / <alpha-value>)',
+          soft: 'rgb(var(--error-soft) / <alpha-value>)',
+          fg: 'rgb(var(--error-fg) / <alpha-value>)',
+        },
+        info: {
+          DEFAULT: 'rgb(var(--info) / <alpha-value>)',
+          soft: 'rgb(var(--info-soft) / <alpha-value>)',
+          fg: 'rgb(var(--info-fg) / <alpha-value>)',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['Poppins', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
+      fontSize: {
+        display: ['clamp(2.75rem, 5vw + 1rem, 5.5rem)', { lineHeight: '1.05', letterSpacing: '-0.02em' }],
+        h1: ['clamp(2.25rem, 3vw + 1rem, 3.5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
+        h2: ['clamp(1.75rem, 2vw + 0.75rem, 2.5rem)', { lineHeight: '1.15', letterSpacing: '-0.015em' }],
+        h3: ['clamp(1.375rem, 1vw + 0.75rem, 1.875rem)', { lineHeight: '1.2', letterSpacing: '-0.01em' }],
+        h4: ['1.25rem', { lineHeight: '1.25', letterSpacing: '-0.01em' }],
+        h5: ['1.0625rem', { lineHeight: '1.3', letterSpacing: '-0.005em' }],
+      },
+      spacing: {
+        18: '4.5rem',
+        22: '5.5rem',
+        30: '7.5rem',
+      },
+      borderRadius: {
+        DEFAULT: '0.625rem',
+        btn: '0.5rem',
+        card: '0.875rem',
+        pill: '9999px',
+        modal: '1.25rem',
+      },
+      boxShadow: {
+        light: '0 1px 2px rgba(15,23,42,0.04), 0 1px 3px rgba(15,23,42,0.06)',
+        medium: '0 4px 12px rgba(15,23,42,0.08), 0 2px 4px rgba(15,23,42,0.04)',
+        heavy: '0 12px 32px rgba(15,23,42,0.12), 0 4px 8px rgba(15,23,42,0.06)',
+        floating: '0 24px 60px rgba(15,23,42,0.16), 0 8px 16px rgba(15,23,42,0.08)',
+        hover: '0 16px 40px rgba(15,23,42,0.14), 0 6px 12px rgba(15,23,42,0.06)',
+        glow: '0 0 0 4px rgb(var(--primary) / 0.12)',
+      },
+      transitionTimingFunction: {
+        spring: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+      transitionDuration: {
+        250: '250ms',
+        350: '350ms',
+      },
+      keyframes: {
+        'fade-in': { from: { opacity: 0 }, to: { opacity: 1 } },
+        'slide-up': { from: { opacity: 0, transform: 'translateY(12px)' }, to: { opacity: 1, transform: 'translateY(0)' } },
+        'scale-in': { from: { opacity: 0, transform: 'scale(0.96)' }, to: { opacity: 1, transform: 'scale(1)' } },
+        shimmer: { '100%': { transform: 'translateX(100%)' } },
+        'accordion-down': { from: { height: 0 }, to: { height: 'var(--radix-accordion-content-height)' } },
+        'accordion-up': { from: { height: 'var(--radix-accordion-content-height)' }, to: { height: 0 } },
+      },
+      animation: {
+        'fade-in': 'fade-in 250ms ease-out',
+        'slide-up': 'slide-up 350ms cubic-bezier(0.22,1,0.36,1)',
+        'scale-in': 'scale-in 250ms cubic-bezier(0.22,1,0.36,1)',
+        shimmer: 'shimmer 1.6s infinite',
+      },
+    },
+  },
+  plugins: [],
+};
