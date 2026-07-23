@@ -1,0 +1,58 @@
+import type { RecentOrder } from '../../types/admin';
+
+export const recentOrders: RecentOrder[] = [
+  {
+    id: '1',
+    orderNumber: 'AUR-9F2K4',
+    customerName: 'Jordan Miller',
+    date: '2025-10-18',
+    paymentStatus: 'paid',
+    status: 'delivered',
+    total: 316.0,
+  },
+  {
+    id: '2',
+    orderNumber: 'AUR-7H1L2',
+    customerName: 'Priya Sharma',
+    date: '2025-10-17',
+    paymentStatus: 'pending',
+    status: 'processing',
+    total: 148.5,
+  },
+  {
+    id: '3',
+    orderNumber: 'AUR-5J3M8',
+    customerName: 'Marcus Chen',
+    date: '2025-10-16',
+    paymentStatus: 'paid',
+    status: 'shipped',
+    total: 210.75,
+  },
+  {
+    id: '4',
+    orderNumber: 'AUR-3K8N1',
+    customerName: 'Elena Rossi',
+    date: '2025-10-15',
+    paymentStatus: 'refunded',
+    status: 'cancelled',
+    total: 89.99,
+  },
+  {
+    id: '5',
+    orderNumber: 'AUR-1P4Q9',
+    customerName: 'Daniel Okafor',
+    date: '2025-10-14',
+    paymentStatus: 'paid',
+    status: 'processing',
+    total: 432.2,
+  },
+  {
+    id: '6',
+    orderNumber: 'AUR-8R2W6',
+    customerName: 'Sofia Andersson',
+    date: '2025-10-13',
+    paymentStatus: 'failed',
+    status: 'cancelled',
+    total: 76.4,
+  },
+];
